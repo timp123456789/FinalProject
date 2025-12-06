@@ -1,0 +1,1 @@
+This is my Final Project for the my swift and IOS class. I would have name it Steppage but I do not want to change the title in risk of losing all my data so I will submit this. The app find the nearest location based on your step data and step goal.
